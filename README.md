@@ -4,6 +4,8 @@
 
 Sou desenvolvedor na área de Dados e IA da Loy Legal. Comecei na Operação e hoje trabalho no Loy Kortex, uma plataforma de inteligência artificial jurídica baseada em agentes especializados, usando Node.js, TypeScript, AdonisJS, BullMQ e Docker para construir e manter funcionalidades, filas de processamento e integrações.
 
+Meus commits profissionais ficam na conta do trabalho: [@GustavoCPadilhaLoy](https://github.com/GustavoCPadilhaLoy)
+
 Antes disso, trabalhei como Desenvolvedor Web e de Automação, criando sites com WordPress e Elementor e automatizando processos com n8n.
 
 Sou Técnico em Desenvolvimento de Sistemas e estou cursando Ciência da Computação na Unochapecó, juntando a base teórica da faculdade com a prática do dia a dia.
